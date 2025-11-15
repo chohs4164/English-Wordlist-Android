@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "word": "announce",
+    "part_of_speech": "V",
+    "meaning": "발표하다, 알리다",
+    "example_sentence": "The CEO will announce the merger details on Friday.",
+    "synonyms": "declare, state",
+    "antonyms": "conceal"
+  },
+  {
+    "id": 2,
+    "word": "efficient",
+    "part_of_speech": "Adj",
+    "meaning": "효율적인, 유능한",
+    "example_sentence": "The new system is more efficient at tracking inventory.",
+    "synonyms": "productive, streamlined",
+    "antonyms": "inefficient"
+  },
+  {
+    "id": 3,
+    "word": "require",
+    "part_of_speech": "V",
+    "meaning": "요구하다, 필요로 하다",
+    "example_sentence": "All applicants are required to submit a resume.",
+    "synonyms": "demand, necessitate",
+    "antonyms": "waive"
+  },
+  {
+    "id": 4,
+    "word": "schedule",
+    "part_of_speech": "N, V",
+    "meaning": "일정, 일정을 잡다",
+    "example_sentence": "Please check the revised training schedule.",
+    "synonyms": "timetable, agenda",
+    "antonyms": "unscheduled"
+  },
+  {
+    "id": 5,
+    "word": "proposal",
+    "part_of_speech": "N",
+    "meaning": "제안(서)",
+    "example_sentence": "The committee reviewed the financial proposal.",
+    "synonyms": "suggestion, plan",
+    "antonyms": ""
+  },
+  {
+    "id": 6,
+    "word": "confirm",
+    "part_of_speech": "V",
+    "meaning": "확인하다, 확정하다",
+    "example_sentence": "Kindly confirm your flight reservation by email.",
+    "synonyms": "verify, authenticate",
+    "antonyms": "cancel"
+  },
+  {
+    "id": 7,
+    "word": "available",
+    "part_of_speech": "Adj",
+    "meaning": "이용 가능한, 시간이 되는",
+    "example_sentence": "I will be available for a meeting tomorrow afternoon.",
+    "synonyms": "accessible, obtainable",
+    "antonyms": "unavailable"
+  },
+  {
+    "id": 8,
+    "word": "responsible",
+    "part_of_speech": "Adj",
+    "meaning": "책임이 있는",
+    "example_sentence": "She is responsible for quality control in the factory.",
+    "synonyms": "accountable, in charge",
+    "antonyms": "irresponsible"
+  },
+  {
+    "id": 9,
+    "word": "address",
+    "part_of_speech": "N, V",
+    "meaning": "주소, 연설하다, 다루다",
+    "example_sentence": "The speaker will address the concerns of the investors.",
+    "synonyms": "speak to, tackle",
+    "antonyms": "ignore"
+  },
+  {
+    "id": 10,
+    "word": "purchase",
+    "part_of_speech": "N, V",
+    "meaning": "구매, 구매하다",
+    "example_sentence": "We need authorization for any major purchase.",
+    "synonyms": "buy, acquire",
+    "antonyms": "sell"
+  },
+  {
+    "id": 11,
+    "word": "establish",
+    "part_of_speech": "V",
+    "meaning": "설립하다, 확립하다",
+    "example_sentence": "The firm was established in 1998 by two partners.",
+    "synonyms": "found, set up",
+    "antonyms": "dismantle"
+  },
+  {
+    "id": 12,
+    "word": "negotiate",
+    "part_of_speech": "V",
+    "meaning": "협상하다",
+    "example_sentence": "They are trying to negotiate a better deal with the vendor.",
+    "synonyms": "bargain, mediate",
+    "antonyms": ""
+  },
+  {
+    "id": 13,
+    "word": "complimentary",
+    "part_of_speech": "Adj",
+    "meaning": "무료의, 칭찬하는",
+    "example_sentence": "Guests receive a complimentary breakfast buffet.",
+    "synonyms": "free, gratis",
+    "antonyms": "paid"
+  },
+  {
+    "id": 14,
+    "word": "opportunity",
+    "part_of_speech": "N",
+    "meaning": "기회",
+    "example_sentence": "This is a great opportunity for career advancement.",
+    "synonyms": "chance, prospect",
+    "antonyms": ""
+  },
+  {
+    "id": 15,
+    "word": "procedure",
+    "part_of_speech": "N",
+    "meaning": "절차, 과정",
+    "example_sentence": "Follow the safety procedure before operating the machine.",
+    "synonyms": "process, protocol",
+    "antonyms": ""
+  },
+  {
+    "id": 16,
+    "word": "contract",
+    "part_of_speech": "N, V",
+    "meaning": "계약, 계약하다",
+    "example_sentence": "Both parties signed the legally binding contract.",
+    "synonyms": "agreement, deal",
+    "antonyms": "break"
+  },
+  {
+    "id": 17,
+    "word": "submit",
+    "part_of_speech": "V",
+    "meaning": "제출하다",
+    "example_sentence": "Employees must submit their expense reports monthly.",
+    "synonyms": "hand in, present",
+    "antonyms": "withdraw"
+  },
+  {
+    "id": 18,
+    "word": "temporary",
+    "part_of_speech": "Adj",
+    "meaning": "일시적인, 임시의",
+    "example_sentence": "The construction work is only a temporary disruption.",
+    "synonyms": "provisional, brief",
+    "antonyms": "permanent"
+  },
+  {
+    "id": 19,
+    "word": "permanent",
+    "part_of_speech": "Adj",
+    "meaning": "영구적인, 정규직의",
+    "example_sentence": "She accepted a permanent position at the head office.",
+    "synonyms": "lasting, fixed",
+    "antonyms": "temporary"
+  },
+  {
+    "id": 20,
+    "word": "inventory",
+    "part_of_speech": "N",
+    "meaning": "재고(품), 목록",
+    "example_sentence": "We are conducting a physical inventory check this week.",
+    "synonyms": "stock, goods",
+    "antonyms": ""
+  },
+  {
+    "id": 21,
+    "word": "provide",
+    "part_of_speech": "V",
+    "meaning": "제공하다",
+    "example_sentence": "The company will provide training for new staff members.",
+    "synonyms": "supply, furnish",
+    "antonyms": "withhold"
+  },
+  {
+    "id": 22,
+    "word": "significantly",
+    "part_of_speech": "Adv",
+    "meaning": "상당히, 중요하게",
+    "example_sentence": "Sales have increased significantly since the promotion.",
+    "synonyms": "considerably, notably",
+    "antonyms": "slightly"
+  },
+  {
+    "id": 23,
+    "word": "exceptional",
+    "part_of_speech": "Adj",
+    "meaning": "이례적인, 뛰어난",
+    "example_sentence": "The customer service was exceptional and highly praised.",
+    "synonyms": "outstanding, superb",
+    "antonyms": "ordinary"
+  },
+  {
+    "id": 24,
+    "word": "distribute",
+    "part_of_speech": "V",
+    "meaning": "배포하다, 분배하다",
+    "example_sentence": "The charity will distribute food to families in need.",
+    "synonyms": "hand out, allocate",
+    "antonyms": ""
+  },
+  {
+    "id": 25,
+    "word": "relocate",
+    "part_of_speech": "V",
+    "meaning": "(장소를) 이전하다",
+    "example_sentence": "The entire department will relocate to the new building.",
+    "synonyms": "move, transfer",
+    "antonyms": ""
+  },
+  {
+    "id": 26,
+    "word": "immediately",
+    "part_of_speech": "Adv",
+    "meaning": "즉시, 곧",
+    "example_sentence": "Please reply to this urgent email immediately.",
+    "synonyms": "right away, instantly",
+    "antonyms": "later"
+  },
+  {
+    "id": 27,
+    "word": "notice",
+    "part_of_speech": "N, V",
+    "meaning": "공고, 통지하다, 알아채다",
+    "example_sentence": "They gave two weeks' notice before resigning.",
+    "synonyms": "announcement, warning",
+    "antonyms": ""
+  },
+  {
+    "id": 28,
+    "word": "renew",
+    "part_of_speech": "V",
+    "meaning": "갱신하다",
+    "example_sentence": "You must renew your membership card annually.",
+    "synonyms": "extend, refresh",
+    "antonyms": "terminate"
+  },
+  {
+    "id": 29,
+    "word": "confident",
+    "part_of_speech": "Adj",
+    "meaning": "확신하는, 자신 있는",
+    "example_sentence": "We are confident in the success of the new product.",
+    "synonyms": "certain, assured",
+    "antonyms": "doubtful"
+  },
+  {
+    "id": 30,
+    "word": "attend",
+    "part_of_speech": "V",
+    "meaning": "참석하다, 다니다",
+    "example_sentence": "All staff members must attend the mandatory seminar.",
+    "synonyms": "be present at, participate",
+    "antonyms": "skip"
+  },
+  {
+    "id": 31,
+    "word": "specialize",
+    "part_of_speech": "V",
+    "meaning": "전문으로 하다",
+    "example_sentence": "Our law firm specializes in corporate finance.",
+    "synonyms": "focus on, major in",
+    "antonyms": ""
+  },
+  {
+    "id": 32,
+    "word": "highly",
+    "part_of_speech": "Adv",
+    "meaning": "매우, 대단히",
+    "example_sentence": "The client praised the service as highly satisfactory.",
+    "synonyms": "extremely, very",
+    "antonyms": "slightly"
+  },
+  {
+    "id": 33,
+    "word": "capable",
+    "part_of_speech": "Adj",
+    "meaning": "~할 능력이 있는",
+    "example_sentence": "She is a highly capable project manager.",
+    "synonyms": "competent, able",
+    "antonyms": "incapable"
+  },
+  {
+    "id": 34,
+    "word": "regret",
+    "part_of_speech": "N, V",
+    "meaning": "후회, 유감스럽게 생각하다",
+    "example_sentence": "We regret to inform you of the cancellation.",
+    "synonyms": "remorse, apologize",
+    "antonyms": "delight"
+  },
+  {
+    "id": 35,
+    "word": "revenue",
+    "part_of_speech": "N",
+    "meaning": "수익, 세입",
+    "example_sentence": "The company reported record-breaking revenue this quarter.",
+    "synonyms": "income, earnings",
+    "antonyms": "expense"
+  },
+  {
+    "id": 36,
+    "word": "approximately",
+    "part_of_speech": "Adv",
+    "meaning": "대략, 약",
+    "example_sentence": "The project will take approximately three months to complete.",
+    "synonyms": "about, nearly",
+    "antonyms": "exactly"
+  },
+  {
+    "id": 37,
+    "word": "apologize",
+    "part_of_speech": "V",
+    "meaning": "사과하다",
+    "example_sentence": "We sincerely apologize for the delay in shipping.",
+    "synonyms": "say sorry, express regret",
+    "antonyms": ""
+  },
+  {
+    "id": 38,
+    "word": "expand",
+    "part_of_speech": "V",
+    "meaning": "확장하다, 확대하다",
+    "example_sentence": "We plan to expand our operations into the Asian market.",
+    "synonyms": "grow, enlarge",
+    "antonyms": "shrink"
+  },
+  {
+    "id": 39,
+    "word": "eligible",
+    "part_of_speech": "Adj",
+    "meaning": "~할 자격이 있는",
+    "example_sentence": "Only full-time employees are eligible for the bonus.",
+    "synonyms": "qualified, entitled",
+    "antonyms": "ineligible"
+  },
+  {
+    "id": 40,
+    "word": "reservation",
+    "part_of_speech": "N",
+    "meaning": "예약",
+    "example_sentence": "We need to make a reservation for the conference room.",
+    "synonyms": "booking, appointment",
+    "antonyms": ""
+  },
+  {
+    "id": 41,
+    "word": "access",
+    "part_of_speech": "N, V",
+    "meaning": "접근, 접근하다",
+    "example_sentence": "Employees must have proper access to the secure files.",
+    "synonyms": "entry, permit",
+    "antonyms": "block"
+  },
+  {
+    "id": 42,
+    "word": "arrangement",
+    "part_of_speech": "N",
+    "meaning": "준비, 배열, 합의",
+    "example_sentence": "Please finalize the travel arrangements by Monday.",
+    "synonyms": "plan, setup, agreement",
+    "antonyms": ""
+  },
+  {
+    "id": 43,
+    "word": "frequently",
+    "part_of_speech": "Adv",
+    "meaning": "자주, 빈번하게",
+    "example_sentence": "We frequently receive inquiries about the new model.",
+    "synonyms": "often, regularly",
+    "antonyms": "rarely"
+  },
+  {
+    "id": 44,
+    "word": "maintenance",
+    "part_of_speech": "N",
+    "meaning": "보수, 유지",
+    "example_sentence": "The factory requires routine equipment maintenance.",
+    "synonyms": "upkeep, repair",
+    "antonyms": ""
+  },
+  {
+    "id": 45,
+    "word": "obtain",
+    "part_of_speech": "V",
+    "meaning": "얻다, 획득하다",
+    "example_sentence": "You need to obtain approval from the director.",
+    "synonyms": "acquire, gain",
+    "antonyms": "lose"
+  },
+  {
+    "id": 46,
+    "word": "replace",
+    "part_of_speech": "V",
+    "meaning": "교체하다",
+    "example_sentence": "We must replace the outdated software with a new version.",
+    "synonyms": "substitute, exchange",
+    "antonyms": "retain"
+  },
+  {
+    "id": 47,
+    "word": "solution",
+    "part_of_speech": "N",
+    "meaning": "해결책",
+    "example_sentence": "We are seeking a creative solution to the current problem.",
+    "synonyms": "answer, resolution",
+    "antonyms": ""
+  },
+  {
+    "id": 48,
+    "word": "measure",
+    "part_of_speech": "N, V",
+    "meaning": "조치, 측정하다",
+    "example_sentence": "The company took severe measures to cut costs.",
+    "synonyms": "action, step, size",
+    "antonyms": ""
+  },
+  {
+    "id": 49,
+    "word": "satisfied",
+    "part_of_speech": "Adj",
+    "meaning": "만족하는",
+    "example_sentence": "We aim to keep all our customers fully satisfied.",
+    "synonyms": "pleased, content",
+    "antonyms": "dissatisfied"
+  },
+  {
+    "id": 50,
+    "word": "promote",
+    "part_of_speech": "V",
+    "meaning": "승진시키다, 홍보하다",
+    "example_sentence": "The goal is to promote the product through social media.",
+    "synonyms": "advertise, elevate",
+    "antonyms": "demote"
+  },
+  {
+    "id": 51,
+    "word": "reduce",
+    "part_of_speech": "V",
+    "meaning": "줄이다, 감소시키다",
+    "example_sentence": "We need to reduce unnecessary spending immediately.",
+    "synonyms": "decrease, cut",
+    "antonyms": "increase"
+  },
+  {
+    "id": 52,
+    "word": "inquiry",
+    "part_of_speech": "N",
+    "meaning": "문의, 조사",
+    "example_sentence": "We received an inquiry about the pricing details.",
+    "synonyms": "question, query, investigation",
+    "antonyms": ""
+  },
+  {
+    "id": 53,
+    "word": "outstanding",
+    "part_of_speech": "Adj",
+    "meaning": "뛰어난, 미결제의",
+    "example_sentence": "We are waiting for payment of several outstanding invoices.",
+    "synonyms": "exceptional, unpaid",
+    "antonyms": "poor"
+  },
+  {
+    "id": 54,
+    "word": "collaborate",
+    "part_of_speech": "V",
+    "meaning": "협력하다",
+    "example_sentence": "The two teams will collaborate on the new marketing campaign.",
+    "synonyms": "cooperate, work together",
+    "antonyms": ""
+  },
+  {
+    "id": 55,
+    "word": "valuable",
+    "part_of_speech": "Adj",
+    "meaning": "귀중한, 가치 있는",
+    "example_sentence": "Her years of experience are a valuable asset to the team.",
+    "synonyms": "precious, worthwhile",
+    "antonyms": "worthless"
+  },
+  {
+    "id": 56,
+    "word": "strictly",
+    "part_of_speech": "Adv",
+    "meaning": "엄격하게",
+    "example_sentence": "All safety regulations must be strictly followed.",
+    "synonyms": "rigorously, sternly",
+    "antonyms": "loosely"
+  },
+  {
+    "id": 57,
+    "word": "postpone",
+    "part_of_speech": "V",
+    "meaning": "연기하다",
+    "example_sentence": "The meeting has been postponed until next Tuesday.",
+    "synonyms": "delay, put off",
+    "antonyms": "advance"
+  },
+  {
+    "id": 58,
+    "word": "enclose",
+    "part_of_speech": "V",
+    "meaning": "동봉하다",
+    "example_sentence": "Please find the required documents enclosed.",
+    "synonyms": "include, insert",
+    "antonyms": "exclude"
+  },
+  {
+    "id": 59,
+    "word": "receipt",
+    "part_of_speech": "N",
+    "meaning": "영수증",
+    "example_sentence": "Keep your receipt as proof of purchase.",
+    "synonyms": "proof of purchase, voucher",
+    "antonyms": ""
+  },
+  {
+    "id": 60,
+    "word": "inform",
+    "part_of_speech": "V",
+    "meaning": "알리다, 통지하다",
+    "example_sentence": "Please inform the supervisor if you plan to take time off.",
+    "synonyms": "notify, tell",
+    "antonyms": "conceal"
+  },
+  {
+    "id": 61,
+    "word": "dedication",
+    "part_of_speech": "N",
+    "meaning": "헌신, 전념",
+    "example_sentence": "Her dedication to the project was admirable.",
+    "synonyms": "commitment, devotion",
+    "antonyms": ""
+  },
+  {
+    "id": 62,
+    "word": "result",
+    "part_of_speech": "N, V",
+    "meaning": "결과, ~로 귀결되다",
+    "example_sentence": "The negotiation resulted in a successful partnership.",
+    "synonyms": "outcome, consequence",
+    "antonyms": "cause"
+  },
+  {
+    "id": 63,
+    "word": "entire",
+    "part_of_speech": "Adj",
+    "meaning": "전체의, 전부의",
+    "example_sentence": "The entire staff contributed to the successful event.",
+    "synonyms": "whole, complete",
+    "antonyms": "partial"
+  },
+  {
+    "id": 64,
+    "word": "function",
+    "part_of_speech": "N, V",
+    "meaning": "기능, 기능하다",
+    "example_sentence": "The new printer is not functioning properly.",
+    "synonyms": "purpose, operate",
+    "antonyms": ""
+  },
+  {
+    "id": 65,
+    "word": "limit",
+    "part_of_speech": "N, V",
+    "meaning": "한계, 제한하다",
+    "example_sentence": "There is a strict limit on the number of attendees.",
+    "synonyms": "restriction, cap",
+    "antonyms": "allow"
+  },
+  {
+    "id": 66,
+    "word": "contribution",
+    "part_of_speech": "N",
+    "meaning": "기여, 공헌",
+    "example_sentence": "We appreciate your contribution to the yearly budget.",
+    "synonyms": "donation, input",
+    "antonyms": ""
+  },
+  {
+    "id": 67,
+    "word": "aware",
+    "part_of_speech": "Adj",
+    "meaning": "알고 있는, 인식하는",
+    "example_sentence": "Are you aware of the changes to the company policy?",
+    "synonyms": "conscious, informed",
+    "antonyms": "unaware"
+  },
+  {
+    "id": 68,
+    "word": "conduct",
+    "part_of_speech": "V",
+    "meaning": "수행하다, 실행하다",
+    "example_sentence": "They will conduct a thorough review of the system.",
+    "synonyms": "carry out, perform",
+    "antonyms": ""
+  },
+  {
+    "id": 69,
+    "word": "facility",
+    "part_of_speech": "N",
+    "meaning": "시설, 설비",
+    "example_sentence": "The gym facility is open to all residents.",
+    "synonyms": "venue, amenity",
+    "antonyms": ""
+  },
+  {
+    "id": 70,
+    "word": "survey",
+    "part_of_speech": "N, V",
+    "meaning": "설문조사, 조사하다",
+    "example_sentence": "Please take a few minutes to complete the customer survey.",
+    "synonyms": "poll, questionnaire",
+    "antonyms": ""
+  },
+  {
+    "id": 71,
+    "word": "reserve",
+    "part_of_speech": "V",
+    "meaning": "예약하다, 비축하다",
+    "example_sentence": "I would like to reserve a seat by the window.",
+    "synonyms": "book, keep",
+    "antonyms": "release"
+  },
+  {
+    "id": 72,
+    "word": "express",
+    "part_of_speech": "V, Adj",
+    "meaning": "표현하다, 급행의",
+    "example_sentence": "I would like to express my gratitude for your help.",
+    "synonyms": "state, convey, fast",
+    "antonyms": ""
+  },
+  {
+    "id": 73,
+    "word": "shortage",
+    "part_of_speech": "N",
+    "meaning": "부족",
+    "example_sentence": "There is a sudden shortage of raw materials.",
+    "synonyms": "lack, deficiency",
+    "antonyms": "surplus"
+  },
+  {
+    "id": 74,
+    "word": "estimate",
+    "part_of_speech": "N, V",
+    "meaning": "견적(액), 추정하다",
+    "example_sentence": "We provided an estimate for the total cost of the work.",
+    "synonyms": "quote, assess",
+    "antonyms": ""
+  },
+  {
+    "id": 75,
+    "word": "instruction",
+    "part_of_speech": "N",
+    "meaning": "지시, 설명서",
+    "example_sentence": "Follow the instructions carefully before assembly.",
+    "synonyms": "directive, guidance",
+    "antonyms": ""
+  },
+  {
+    "id": 76,
+    "word": "handle",
+    "part_of_speech": "V",
+    "meaning": "다루다, 처리하다",
+    "example_sentence": "She is skilled at handling difficult customer situations.",
+    "synonyms": "manage, deal with",
+    "antonyms": ""
+  },
+  {
+    "id": 77,
+    "word": "merger",
+    "part_of_speech": "N",
+    "meaning": "합병",
+    "example_sentence": "The recent merger created the largest bank in the region.",
+    "synonyms": "acquisition, combination",
+    "antonyms": ""
+  },
+  {
+    "id": 78,
+    "word": "brief",
+    "part_of_speech": "Adj, V",
+    "meaning": "간단한, 보고하다",
+    "example_sentence": "Please give me a brief summary of the meeting.",
+    "synonyms": "short, concise, inform",
+    "antonyms": "long"
+  },
+  {
+    "id": 79,
+    "word": "participate",
+    "part_of_speech": "V",
+    "meaning": "참가하다",
+    "example_sentence": "You are encouraged to participate in the workshop.",
+    "synonyms": "join, take part",
+    "antonyms": "withdraw"
+  },
+  {
+    "id": 80,
+    "word": "recommend",
+    "part_of_speech": "V",
+    "meaning": "추천하다",
+    "example_sentence": "I highly recommend this new project management software.",
+    "synonyms": "suggest, endorse",
+    "antonyms": "criticize"
+  },
+  {
+    "id": 81,
+    "word": "primary",
+    "part_of_speech": "Adj",
+    "meaning": "주요한, 기본적인",
+    "example_sentence": "Our primary goal is customer satisfaction.",
+    "synonyms": "main, essential",
+    "antonyms": "secondary"
+  },
+  {
+    "id": 82,
+    "word": "policy",
+    "part_of_speech": "N",
+    "meaning": "정책",
+    "example_sentence": "The company has a strict non-smoking policy.",
+    "synonyms": "rule, guideline",
+    "antonyms": ""
+  },
+  {
+    "id": 83,
+    "word": "extend",
+    "part_of_speech": "V",
+    "meaning": "연장하다, 확대하다",
+    "example_sentence": "We plan to extend the deadline by one week.",
+    "synonyms": "lengthen, broaden",
+    "antonyms": "shorten"
+  },
+  {
+    "id": 84,
+    "word": "necessary",
+    "part_of_speech": "Adj",
+    "meaning": "필요한",
+    "example_sentence": "It is necessary to wear safety equipment in the lab.",
+    "synonyms": "essential, required",
+    "antonyms": "unnecessary"
+  },
+  {
+    "id": 85,
+    "word": "evidence",
+    "part_of_speech": "N",
+    "meaning": "증거",
+    "example_sentence": "The report provides evidence of the system's efficiency.",
+    "synonyms": "proof, data",
+    "antonyms": ""
+  },
+  {
+    "id": 86,
+    "word": "expertise",
+    "part_of_speech": "N",
+    "meaning": "전문 지식",
+    "example_sentence": "We hired a consultant for his financial expertise.",
+    "synonyms": "skill, proficiency",
+    "antonyms": ""
+  },
+  {
+    "id": 87,
+    "word": "secure",
+    "part_of_speech": "V, Adj",
+    "meaning": "확보하다, 안전한",
+    "example_sentence": "The team managed to secure a large investment.",
+    "synonyms": "obtain, ensure, safe",
+    "antonyms": "lose"
+  },
+  {
+    "id": 88,
+    "word": "revise",
+    "part_of_speech": "V",
+    "meaning": "수정하다, 개정하다",
+    "example_sentence": "Please revise the proposal based on the client's feedback.",
+    "synonyms": "amend, alter",
+    "antonyms": ""
+  },
+  {
+    "id": 89,
+    "word": "forward",
+    "part_of_speech": "V, Adv",
+    "meaning": "전달하다, 앞으로",
+    "example_sentence": "Can you forward the email to the entire team?",
+    "synonyms": "send, relay",
+    "antonyms": "backward"
+  },
+  {
+    "id": 90,
+    "word": "anticipate",
+    "part_of_speech": "V",
+    "meaning": "예상하다, 기대하다",
+    "example_sentence": "We anticipate a high demand for the new smartphone.",
+    "synonyms": "expect, foresee",
+    "antonyms": ""
+  },
+  {
+    "id": 91,
+    "word": "success",
+    "part_of_speech": "N",
+    "meaning": "성공",
+    "example_sentence": "Years of hard work led to the ultimate success of the project.",
+    "synonyms": "achievement, triumph",
+    "antonyms": "failure"
+  },
+  {
+    "id": 92,
+    "word": "strategy",
+    "part_of_speech": "N",
+    "meaning": "전략",
+    "example_sentence": "The company is developing a new marketing strategy.",
+    "synonyms": "plan, tactic",
+    "antonyms": ""
+  },
+  {
+    "id": 93,
+    "word": "permission",
+    "part_of_speech": "N",
+    "meaning": "허가, 승낙",
+    "example_sentence": "You need written permission to access the restricted area.",
+    "synonyms": "authorization, consent",
+    "antonyms": ""
+  },
+  {
+    "id": 94,
+    "word": "mandatory",
+    "part_of_speech": "Adj",
+    "meaning": "의무적인, 강제적인",
+    "example_sentence": "The annual health checkup is mandatory for all staff.",
+    "synonyms": "compulsory, required",
+    "antonyms": "voluntary"
+  },
+  {
+    "id": 95,
+    "word": "concern",
+    "part_of_speech": "N, V",
+    "meaning": "우려, 관련되다",
+    "example_sentence": "Employee satisfaction is a major concern for management.",
+    "synonyms": "worry, issue, relate to",
+    "antonyms": ""
+  },
+  {
+    "id": 96,
+    "word": "attract",
+    "part_of_speech": "V",
+    "meaning": "끌어들이다, 유치하다",
+    "example_sentence": "The new advertisement aims to attract younger customers.",
+    "synonyms": "appeal to, lure",
+    "antonyms": "repel"
+  },
+  {
+    "id": 97,
+    "word": "increase",
+    "part_of_speech": "N, V",
+    "meaning": "증가, 증가하다",
+    "example_sentence": "We expect a slight increase in production next quarter.",
+    "synonyms": "rise, growth",
+    "antonyms": "decrease"
+  },
+  {
+    "id": 98,
+    "word": "ensure",
+    "part_of_speech": "V",
+    "meaning": "보장하다, 확실하게 하다",
+    "example_sentence": "Please ensure that all data is backed up daily.",
+    "synonyms": "guarantee, make sure",
+    "antonyms": ""
+  },
+  {
+    "id": 99,
+    "word": "recognize",
+    "part_of_speech": "V",
+    "meaning": "인정하다, 인식하다",
+    "example_sentence": "The staff member was recognized for her excellent service.",
+    "synonyms": "acknowledge, identify",
+    "antonyms": "ignore"
+  },
+  {
+    "id": 100,
+    "word": "essential",
+    "part_of_speech": "Adj",
+    "meaning": "필수적인, 본질적인",
+    "example_sentence": "Communication is essential for a strong team performance.",
+    "synonyms": "vital, crucial",
+    "antonyms": "unnecessary"
+  }
+]
